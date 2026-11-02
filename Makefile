@@ -1566,7 +1566,7 @@ __modinst_pre:
 ifeq ($(CONFIG_EXYNOS_FMP_INTEGRITY_TEST), y)
 	@$(kecho) ' FIPS Generate and embed HMAC ';
 	@$(srctree)/scripts/fmp/IntegrityCheckProvider.py \
-		drivers/crypto/fmp/fmp-core.ko drivers/crypto/fmp/fips140_ic_support.c
+		drivers/crypto/fmp/fmp-core.ko $(srctree)/drivers/crypto/fmp/fips140_ic_support.c
 endif
 	@rm -rf $(MODLIB)/kernel
 	@rm -f $(MODLIB)/source
