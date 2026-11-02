@@ -11,7 +11,7 @@ VARIANT = android
 KERNEL_BASE_VERSION = 5.10.223-0
 
 # The kernel cmdline to use
-KERNEL_BOOTIMAGE_CMDLINE = droidian.lvm.prefer
+KERNEL_BOOTIMAGE_CMDLINE = console=tty0 droidian.lvm.prefer
 
 # Slug for the device vendor. This is going to be used in the KERNELRELASE
 # and package names.
