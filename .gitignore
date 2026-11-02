@@ -1,0 +1,10 @@
+out/
+out/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.substvars
+debian/linux-bootimage-*/
+debian/linux-headers-*/
+debian/linux-image-*/
+debian/path-override/
