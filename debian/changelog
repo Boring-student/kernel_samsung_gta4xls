@@ -1,6 +1,6 @@
-linux-android-samsung-gta4xls (0.0.0+git20261102061901.89dcd58.droidian+git20261102064821.2d48c39.droidian) trixie; urgency=medium
+linux-android-samsung-gta4xls (0.0.0+git20261102061901.89dcd58.droidian+git20261102064821.2d48c39.droidian+git20261102083317.a84a0a2.droidian) trixie; urgency=medium
 
-  * Add assembler include path
+  * FMP HMAC step: absolute source path
 
- -- build <build@localhost>  Mon, 02 Nov 2026 06:48:21 +0000
+ -- build <build@localhost>  Mon, 02 Nov 2026 08:33:17 +0000
 
