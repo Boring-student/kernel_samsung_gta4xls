@@ -1,6 +1,6 @@
-linux-android-samsung-gta4xls (0.0.0+git20261102061901.89dcd58.droidian) trixie; urgency=medium
+linux-android-samsung-gta4xls (0.0.0+git20261102061901.89dcd58.droidian+git20261102064821.2d48c39.droidian) trixie; urgency=medium
 
-  * Droidian packaging
+  * Add assembler include path
 
- -- build <build@localhost>  Mon, 02 Nov 2026 06:19:01 +0000
+ -- build <build@localhost>  Mon, 02 Nov 2026 06:48:21 +0000
 

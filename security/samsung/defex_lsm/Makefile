@@ -182,9 +182,9 @@ endif
 ccflags-y := -Wformat
 
 EXTRA_CFLAGS += -I$(srctree)/$(src)
-EXTRA_AFLAGS += -Isecurity/samsung/defex_lsm
+EXTRA_AFLAGS += -I$(srctree)/security/samsung/defex_lsm
 EXTRA_CFLAGS += -I$(srctree)/$(src)/cert
-EXTRA_AFLAGS += -Isecurity/samsung/defex_lsm/cert
+EXTRA_AFLAGS += -I$(srctree)/security/samsung/defex_lsm/cert
 
 ifneq ($(wildcard  $(srctree)/$(src)/pack_rules.c),)
     EXTRA_CFLAGS += $(DEFEX_DEFINES)

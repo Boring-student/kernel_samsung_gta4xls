@@ -3,8 +3,8 @@ obj-$(CONFIG_FIVE) += five.o
 obj-$(CONFIG_FIVE_PA_FEATURE) += five_pa.o
 
 EXTRA_CFLAGS += -I$(src)
-asflags-y += -Isecurity/integrity/five
-asflags-y += -Isecurity/samsung/five
+asflags-y += -I$(srctree)/security/integrity/five
+asflags-y += -I$(srctree)/security/samsung/five
 ccflags-y += -I$(srctree)
 ccflags-y += -Wformat
 

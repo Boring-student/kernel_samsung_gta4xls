@@ -159,7 +159,7 @@ ccflags-y += -DCONFIG_SCSC_WLAN_MAX_INTERFACES=$(CONFIG_SCSC_WLAN_MAX_INTERFACES
 # Android specific build options
 ccflags-$(CONFIG_SCSC_WLAN_ANDROID) += -DCONFIG_SCSC_WLAN_ANDROID
 
-ccflags-y += -Idrivers/misc/samsung/scsc
+ccflags-y += -I$(srctree)/drivers/misc/samsung/scsc
 # Android Platform version
 ifneq ($(ANDROID_VERSION),)
 ANDROID_PLATFORM_VERSION=$(shell expr $(ANDROID_VERSION) / 10000)
